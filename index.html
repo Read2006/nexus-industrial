@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Industrial Solutions | Industrial Supplier Pakistan</title>
+    <meta name="description" content="SECP-registered industrial distributor serving cement, steel, sugar, refractory, and oil & gas industries across Pakistan. 24-hour quotations. Nationwide delivery.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif;
+            background: #0F1419;
+            color: #E8EAEF;
+            line-height: 1.6;
+        }
+
+        a {
+            color: #00D9FF;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #0AFDE0;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 50;
+            background: transparent;
+            padding: 20px 40px;
+            transition: all 0.3s;
+        }
+
+        header.scrolled {
+            background: #1A2332;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #00D9FF;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #E8EAEF;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #00D9FF;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #0F1419 0%, #1A2332 100%);
+            padding: 180px 40px 80px;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-blue {
+            background: linear-gradient(135deg, #00D9FF, #0AFDE0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #B0B5C0;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        button {
+            padding: 16px 40px;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: #00D9FF;
+            color: #0F1419;
+        }
+
+        .btn-primary:hover {
+            box-shadow: 0 0 30px rgba(0, 217, 255, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid #00D9FF;
+            color: #00D9FF;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(0, 217, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .stats {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid #4A5568;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: 700;
+            color: #00D9FF;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: #B0B5C0;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            .hero p {
+                font-size: 16px;
+            }
+            .stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .buttons {
+                flex-direction: column;
+            }
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+
+        section > p {
+            text-align: center;
+            color: #B0B5C0;
+            margin-bottom: 60px;
+            font-size: 18px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .bg-navy {
+            background: #1A2332;
+        }
+
+        .bg-gunmetal {
+            background: #2C3E50;
+        }
+
+        /* Grid */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+
+        @media (max-width: 1024px) {
+            .grid-3 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .grid-4 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Cards */
+        .card {
+            background: #2C3E50;
+            padding: 32px;
+            border-radius: 12px;
+            border: 1px solid #4A5568;
+            transition: all 0.3s;
+        }
+
+        .card:hover {
+            border-color: #00D9FF;
+            box-shadow: 0 10px 30px rgba(0, 217, 255, 0.1);
+            transform: translateY(-4px);
+        }
+
+        .card-icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+
+        .card h3 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #B0B5C0;
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+
+        .card a {
+            color: #00D9FF;
+            font-weight: 500;
+        }
+
+        /* CTA Section */
+        .cta {
+            background: linear-gradient(90deg, #00D9FF, #0AFDE0);
+            padding: 64px 40px;
+            border-radius: 16px;
+            text-align: center;
+            color: #0F1419;
+            margin: 80px 40px;
+        }
+
+        .cta h2 {
+            font-size: 40px;
+            color: #0F1419;
+            margin-bottom: 16px;
+        }
+
+        .cta p {
+            font-size: 18px;
+            color: rgba(15, 20, 25, 0.8);
+            margin-bottom: 32px;
+        }
+
+        .cta button {
+            background: #0F1419;
+            color: #00D9FF;
+            margin: 0 10px;
+        }
+
+        .cta button:hover {
+            background: rgba(15, 20, 25, 0.8);
+        }
+
+        /* Certifications */
+        .certs {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+            padding: 32px;
+            border-top: 1px solid #4A5568;
+            border-bottom: 1px solid #4A5568;
+        }
+
+        .cert-badge {
+            width: 80px;
+            height: 80px;
+            background: #2C3E50;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 600;
+            color: #00D9FF;
+            border: 1px solid #00D9FF;
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            margin-top: 40px;
+        }
+
+        .contact-box {
+            background: #1A2332;
+            padding: 32px;
+            border-radius: 12px;
+            border: 1px solid #4A5568;
+        }
+
+        .contact-box h3 {
+            color: #00D9FF;
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        .contact-item {
+            margin-bottom: 20px;
+        }
+
+        .contact-item-label {
+            color: #00D9FF;
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .contact-item-value {
+            color: #B0B5C0;
+            font-size: 14px;
+        }
+
+        input, textarea {
+            width: 100%;
+            background: #0F1419;
+            border: 1px solid #4A5568;
+            color: #E8EAEF;
+            padding: 12px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #00D9FF;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        /* Footer */
+        footer {
+            background: #0F1419;
+            border-top: 1px solid #4A5568;
+            padding: 40px;
+            text-align: center;
+            color: #B0B5C0;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            section {
+                padding: 40px 20px;
+            }
+            .cta {
+                margin: 40px 20px;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            section h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <header-content>
+            <div class="logo">NIS</div>
+            <nav>
+                <a href="#products">Products</a>
+                <a href="#industries">Industries</a>
+                <a href="#why">Why Us</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header-content>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Industrial Supplies You Can Trust. <span class="hero-blue">Sourced Fast. Delivered Nationwide.</span></h1>
+            <p>Nexus Industrial Solutions: SECP/FBR registered distributor serving cement, steel, sugar, refractory, and oil & gas industries across Pakistan. Direct sourcing. Tax-compliant. 24-hour quotations.</p>
+            <div class="buttons">
+                <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Send RFQ Now</button>
+                <button class="btn-secondary" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">View Products</button>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">Years Operating</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Active Clients</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">48hrs</div>
+                    <div class="stat-label">RFQ Response</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="bg-navy">
+        <h2>What We Supply</h2>
+        <p>Complete industrial ecosystem. Browse our core offerings or contact us for custom sourcing.</p>
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-icon">⚙️</div>
+                <h3>Bearings & Power Transmission</h3>
+                <p>Motors, bearings, pumps, gearboxes, shafts</p>
+                <a href="#">Explore ></a>
+            </div>
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3>Electrical Equipment</h3>
+                <p>Control panels, transformers, generators, wiring</p>
+                <a href="#">Explore ></a>
+            </div>
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h3>Instrumentation</h3>
+                <p>Sensors, flow meters, temperature controllers</p>
+                <a href="#">Explore ></a>
+            </div>
+            <div class="card">
+                <div class="card-icon">🔧</div>
+                <h3>Industrial Tools</h3>
+                <p>Fasteners, hand tools, power tools, safety</p>
+                <a href="#">Explore ></a>
+            </div>
+            <div class="card">
+                <div class="card-icon">🔌</div>
+                <h3>Pipes, Valves & Fittings</h3>
+                <p>Carbon steel, stainless, cast iron, accessories</p>
+                <a href="#">Explore ></a>
+            </div>
+            <div class="card">
+                <div class="card-icon">🛡️</div>
+                <h3>Safety Equipment</h3>
+                <p>Helmets, gloves, harnesses, respiratory</p>
+                <a href="#">Explore ></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section id="industries" class="bg-gunmetal">
+        <h2>Trusted by Pakistan's Leading Industries</h2>
+        <p>From cement plants to oil & gas operations, we supply critical components across key sectors.</p>
+        <div style="space-y: 40px;">
+            <div style="margin-bottom: 60px;">
+                <h3 style="color: #00D9FF; margin-bottom: 12px; font-size: 24px;">🏭 Cement Manufacturing</h3>
+                <p style="color: #B0B5C0; margin-bottom: 12px;">Replacement bearings, motors, gearboxes for rotary kilns, mills, and conveyors. Stock available for emergency orders.</p>
+                <div style="color: #00D9FF; font-size: 24px; font-weight: 700;">50+</div>
+                <div style="color: #B0B5C0; font-size: 14px;">cement plants supplied</div>
+            </div>
+            <div style="margin-bottom: 60px;">
+                <h3 style="color: #00D9FF; margin-bottom: 12px; font-size: 24px;">⚙️ Steel & Rolling Mills</h3>
+                <p style="color: #B0B5C0; margin-bottom: 12px;">Specialized components for furnaces, rolling stands. High-temperature valves, hydraulic systems, power transmission equipment.</p>
+                <div style="color: #00D9FF; font-size: 24px; font-weight: 700;">35+</div>
+                <div style="color: #B0B5C0; font-size: 14px;">steel mills served</div>
+            </div>
+            <div style="margin-bottom: 60px;">
+                <h3 style="color: #00D9FF; margin-bottom: 12px; font-size: 24px;">🍬 Sugar Industry</h3>
+                <p style="color: #B0B5C0; margin-bottom: 12px;">Mill machinery spares, centrifugal equipment, motors, pumps, control systems. Stock ahead of crushing season.</p>
+                <div style="color: #00D9FF; font-size: 24px; font-weight: 700;">45+</div>
+                <div style="color: #B0B5C0; font-size: 14px;">sugar mills</div>
+            </div>
+            <div>
+                <h3 style="color: #00D9FF; margin-bottom: 12px; font-size: 24px;">🛢️ Oil & Gas Sector</h3>
+                <p style="color: #B0B5C0; margin-bottom: 12px;">Valves, pumps, electrical equipment, safety gear for E&P operations. ITAR-aware. 24-hour emergency response.</p>
+                <div style="color: #00D9FF; font-size: 24px; font-weight: 700;">30+</div>
+                <div style="color: #B0B5C0; font-size: 14px;">oil & gas operators</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why" class="bg-navy">
+        <h2>Why Choose Nexus</h2>
+        <p style="margin-bottom: 40px;">We're not the cheapest. <strong>We're the most reliable.</strong></p>
+        <div class="grid-4">
+            <div class="card">
+                <div class="card-icon">🌍</div>
+                <h3>Nationwide Delivery</h3>
+                <p>RFQ in the morning, quote by evening. Ships nationwide within 5-7 days. Insurance included.</p>
+                <div style="font-size: 12px; color: #B0B5C0;">
+                    ✓ 24-hour quotation<br>
+                    ✓ Nationwide shipping<br>
+                    ✓ Full insurance
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon">✅</div>
+                <h3>SECP-Registered & Compliant</h3>
+                <p>SECP registration, FBR NTN, GST registration. Tax invoices guaranteed. Full audit trail.</p>
+                <div style="font-size: 12px; color: #B0B5C0;">
+                    ✓ SECP/FBR compliant<br>
+                    ✓ Tax invoices<br>
+                    ✓ Test certificates
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon">📋</div>
+                <h3>OEM + Alternatives</h3>
+                <p>Genuine brands (SKF, Grundfos) AND quality cost-effective alternatives. Full transparency.</p>
+                <div style="font-size: 12px; color: #B0B5C0;">
+                    ✓ Genuine OEM brands<br>
+                    ✓ Vetted alternatives<br>
+                    ✓ Transparent pricing
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon">📞</div>
+                <h3>Flexible Payment Terms</h3>
+                <p>New clients: 50/50. Repeat clients: LC or 30-day credit. Bank transfer, pay order, cheque.</p>
+                <div style="font-size: 12px; color: #B0B5C0;">
+                    ✓ 50/50 for new clients<br>
+                    ✓ Credit for repeats<br>
+                    ✓ Multiple methods
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <div class="cta">
+        <h2>Need Equipment Fast?</h2>
+        <p>Get a quote in 24 hours. Our procurement specialists will source exactly what you need.</p>
+        <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Request a Quote</button>
+        <button style="background: transparent; border: 2px solid #0F1419; color: #0F1419; margin-left: 20px;">Call: +92-51-XXXX-XXXX</button>
+    </div>
+
+    <!-- Certifications -->
+    <section class="bg-navy">
+        <h2>Registered. Compliant. Verified.</h2>
+        <div class="certs">
+            <div class="cert-badge">SECP</div>
+            <div class="cert-badge">FBR</div>
+            <div class="cert-badge">GST</div>
+            <div class="cert-badge">ISO</div>
+            <div class="cert-badge">ITAR</div>
+            <div class="cert-badge">LIC</div>
+        </div>
+        <p style="text-align: center; color: #B0B5C0; font-size: 14px;">All certifications verified annually</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-gunmetal">
+        <h2>Get in Touch</h2>
+        <div class="contact-grid">
+            <!-- Form -->
+            <div class="contact-box">
+                <h3>Quick RFQ</h3>
+                <form onsubmit="handleSubmit(event)">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="text" placeholder="Company Name" required>
+                    <input type="tel" placeholder="Phone" required>
+                    <textarea placeholder="What do you need?" required></textarea>
+                    <button type="submit" class="btn-primary" style="width: 100%; margin: 0;">Send RFQ</button>
+                </form>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="contact-box">
+                <h3>Contact Us</h3>
+                <div class="contact-item">
+                    <div class="contact-item-label">Phone</div>
+                    <div class="contact-item-value"><a href="tel:+925151234567">+92-51-XXXX-XXXX</a></div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-item-label">WhatsApp</div>
+                    <div class="contact-item-value"><a href="https://wa.me/923001234567">+92-300-XXXX-XXX</a></div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-item-label">Email</div>
+                    <div class="contact-item-value"><a href="mailto:orders@nexusindustrial.com">orders@nexusindustrial.com</a></div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-item-label">Hours</div>
+                    <div class="contact-item-value">Mon-Fri: 9am-5pm<br>24/7 Emergency</div>
+                </div>
+            </div>
+
+            <!-- Address -->
+            <div class="contact-box">
+                <h3>Our Office</h3>
+                <div class="contact-item">
+                    <div class="contact-item-label">Islamabad HQ</div>
+                    <div class="contact-item-value">[Your Full Address]<br>Islamabad, Pakistan</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-item-label">Hours</div>
+                    <div class="contact-item-value">Mon-Fri: 9am-5pm<br>Sat: 10am-2pm<br>Sun: Closed</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Nexus Industrial Solutions. All rights reserved.</p>
+        <p>SECP Reg: [NUMBER] | FBR NTN: [NUMBER]</p>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Form submission
+        function handleSubmit(event) {
+            event.preventDefault();
+            alert('Thank you! We will respond within 24 hours.');
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>
